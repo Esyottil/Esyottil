@@ -1,44 +1,11 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/signal.svg" width="960" alt="Purple pulse traveling across a terminal-style circuit trace" />
+</p>
 
-# 👋 Hi, I'm Esyottil
+# Esyottil
 
-*Low-level developer • Linux enthusiast • Systems programming*
+I like digging into what happens below the API: how a process runs, where memory goes, and what the OS actually does when a program asks for something.
 
----
+My corner of GitHub is about **Linux and systems programming**. I like small experiments that answer one concrete question and leave behind something I can run again.
 
-## ⚙️ Tech Stack
-
-![](https://skillicons.dev/icons?i=cpp,c,python,linux,bash,git,vscode&theme=dark)
-
-![](https://img.shields.io/badge/Assembly-000000?style=for-the-badge&logo=assemblyscript&logoColor=white)
-
----
-
-## 💻 Environment
-
-![](https://img.shields.io/badge/Artix_Linux-1793D1?style=for-the-badge&logo=artixlinux&logoColor=white)
-![](https://img.shields.io/badge/Windows_10-0078D6?style=for-the-badge&logo=windows10&logoColor=white)
-
-![](https://img.shields.io/badge/i3-52C0FF?style=for-the-badge&logo=i3&logoColor=white)
-![](https://img.shields.io/badge/Picom-20232A?style=for-the-badge)
-![](https://img.shields.io/badge/Alacritty-F46D01?style=for-the-badge&logo=alacritty&logoColor=white)
-
----
-
-## 📈 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Esyottil&show_icons=true&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Esyottil&layout=compact&theme=tokyonight&hide_border=true)
-
-![](https://streak-stats.demolab.com?user=Esyottil&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=Esyottil&theme=tokyo-night&hide_border=true)
-
----
-
-![](https://komarev.com/ghpvc/?username=Esyottil&style=for-the-badge&color=7aa2f7)
-
-> *Close to the hardware. Close to perfection.*
-
-</div>
+[Browse my repositories](https://github.com/Esyottil?tab=repositories)
